@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/ManyToMany_overall/ManyToMany_overall/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/NativeQuery/NativeQuery/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Onetomany_manytoone/Onetomany_manytoone/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ResponseEntity/ResponseEntity/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Schedulers/Schedulers/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Student_crud/Student_crud/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/Student_get_post/Student_get_post/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/bi_manyTomany/bi_manyTomany/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/cache_default/cache_default/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/cache_redis/cache_redis/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/crud_jpa/crud_jpa/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/mailTriggering/mailTriggering/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/manyTOmany/manyTOmany/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/onetoOne/onetoOne/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/overall_project/overall_project/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/profiles/profiles/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/transactional/transactional/src/main/java" charset="UTF-8" />
+  </component>
+</project>

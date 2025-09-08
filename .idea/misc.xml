@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/crud_jpa/crud_jpa/pom.xml" />
+        <option value="$PROJECT_DIR$/onetoOne/onetoOne/pom.xml" />
+        <option value="$PROJECT_DIR$/profiles/profiles/pom.xml" />
+        <option value="$PROJECT_DIR$/manyTOmany/manyTOmany/pom.xml" />
+        <option value="$PROJECT_DIR$/Schedulers/Schedulers/pom.xml" />
+        <option value="$PROJECT_DIR$/cache_redis/cache_redis/pom.xml" />
+        <option value="$PROJECT_DIR$/NativeQuery/NativeQuery/pom.xml" />
+        <option value="$PROJECT_DIR$/Student_crud/Student_crud/pom.xml" />
+        <option value="$PROJECT_DIR$/bi_manyTomany/bi_manyTomany/pom.xml" />
+        <option value="$PROJECT_DIR$/cache_default/cache_default/pom.xml" />
+        <option value="$PROJECT_DIR$/transactional/transactional/pom.xml" />
+        <option value="$PROJECT_DIR$/mailTriggering/mailTriggering/pom.xml" />
+        <option value="$PROJECT_DIR$/ResponseEntity/ResponseEntity/pom.xml" />
+        <option value="$PROJECT_DIR$/overall_project/overall_project/pom.xml" />
+        <option value="$PROJECT_DIR$/Student_get_post/Student_get_post/pom.xml" />
+        <option value="$PROJECT_DIR$/ManyToMany_overall/ManyToMany_overall/pom.xml" />
+        <option value="$PROJECT_DIR$/Onetomany_manytoone/Onetomany_manytoone/pom.xml" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_17" default="true" project-jdk-name="ms-17" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

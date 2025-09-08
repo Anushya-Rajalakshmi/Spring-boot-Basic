@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Annotation profile for Onetomany_manytoone" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.38/lombok-1.18.38.jar" />
+        </processorPath>
+        <module name="cache_default" />
+        <module name="bi_manyTomany" />
+        <module name="cache_redis" />
+        <module name="mailTriggering" />
+        <module name="Schedulers" />
+        <module name="Student_crud" />
+        <module name="profiles" />
+        <module name="overall_project" />
+        <module name="ManyToMany_overall" />
+        <module name="manyTOmany" />
+        <module name="ResponseEntity" />
+        <module name="NativeQuery" />
+        <module name="crud_jpa" />
+        <module name="Onetomany_manytoone" />
+        <module name="Student_get_post" />
+        <module name="onetoOne" />
+        <module name="transactional" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ManyToMany_overall" options="-parameters" />
+      <module name="NativeQuery" options="-parameters" />
+      <module name="Onetomany_manytoone" options="-parameters" />
+      <module name="ResponseEntity" options="-parameters" />
+      <module name="Schedulers" options="-parameters" />
+      <module name="Student_crud" options="-parameters" />
+      <module name="Student_get_post" options="-parameters" />
+      <module name="bi_manyTomany" options="-parameters" />
+      <module name="cache_default" options="-parameters" />
+      <module name="cache_redis" options="-parameters" />
+      <module name="crud_jpa" options="-parameters" />
+      <module name="mailTriggering" options="-parameters" />
+      <module name="manyTOmany" options="-parameters" />
+      <module name="onetoOne" options="-parameters" />
+      <module name="overall_project" options="-parameters" />
+      <module name="profiles" options="-parameters" />
+      <module name="transactional" options="-parameters" />
+    </option>
+  </component>
+</project>
